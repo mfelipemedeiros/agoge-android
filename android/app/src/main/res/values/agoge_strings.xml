@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="agoge_accessibility_label">Agoge — proteção de foco</string>
+    <string name="agoge_accessibility_description">Identifica qual app está aberto para aplicar suas regras de foco e proteção. Funciona só no aparelho; nada é enviado para fora.</string>
+    <string name="agoge_admin_label">Agoge — proteção contra desinstalação</string>
+</resources>

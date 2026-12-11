@@ -1,0 +1,365 @@
+[
+ {
+  "key": "full-body-3x",
+  "name": "Full Body 3x",
+  "description": "Corpo inteiro, ideal para iniciantes (3 dias/semana).",
+  "level": "iniciante",
+  "daysPerWeek": 3,
+  "days": [
+   {
+    "name": "Full Body",
+    "exercises": [
+     {
+      "key": "agachamento-livre",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "supino-reto",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "remada-curvada",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "desenvolvimento-halteres",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "rosca-direta",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "rest": 60
+     },
+     {
+      "key": "triceps-corda",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "rest": 60
+     },
+     {
+      "key": "prancha",
+      "sets": 3,
+      "repsMin": 30,
+      "repsMax": 60,
+      "rest": 60
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "abc",
+  "name": "ABC Hipertrofia",
+  "description": "Divisão ABC: peito/ombro/tríceps, costas/bíceps, pernas.",
+  "level": "intermediario",
+  "daysPerWeek": 3,
+  "days": [
+   {
+    "name": "A — Peito, ombro e tríceps",
+    "exercises": [
+     {
+      "key": "supino-reto",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "rest": 120
+     },
+     {
+      "key": "supino-inclinado-halteres",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "desenvolvimento-halteres",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "elevacao-lateral",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "rest": 60
+     },
+     {
+      "key": "triceps-corda",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "triceps-testa",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     }
+    ]
+   },
+   {
+    "name": "B — Costas e bíceps",
+    "exercises": [
+     {
+      "key": "barra-fixa",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "rest": 120
+     },
+     {
+      "key": "remada-curvada",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "puxada-frente",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "remada-baixa",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "rosca-direta",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "rosca-alternada",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "rest": 60
+     }
+    ]
+   },
+   {
+    "name": "C — Pernas",
+    "exercises": [
+     {
+      "key": "agachamento-livre",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "rest": 150
+     },
+     {
+      "key": "leg-press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "stiff",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "mesa-flexora",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "cadeira-extensora",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "panturrilha-em-pe",
+      "sets": 4,
+      "repsMin": 12,
+      "repsMax": 15,
+      "rest": 60
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "ppl",
+  "name": "Push Pull Legs",
+  "description": "Empurrar, puxar e pernas (6 dias/semana, repetindo a sequência).",
+  "level": "avancado",
+  "daysPerWeek": 6,
+  "days": [
+   {
+    "name": "Push",
+    "exercises": [
+     {
+      "key": "supino-reto",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "rest": 120
+     },
+     {
+      "key": "supino-inclinado-halteres",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "desenvolvimento-halteres",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "elevacao-lateral",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "rest": 60
+     },
+     {
+      "key": "triceps-corda",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "triceps-testa",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     }
+    ]
+   },
+   {
+    "name": "Pull",
+    "exercises": [
+     {
+      "key": "barra-fixa",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "rest": 120
+     },
+     {
+      "key": "remada-curvada",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "puxada-frente",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "remada-baixa",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "rosca-direta",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "rosca-alternada",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "rest": 60
+     }
+    ]
+   },
+   {
+    "name": "Legs",
+    "exercises": [
+     {
+      "key": "agachamento-livre",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "rest": 150
+     },
+     {
+      "key": "leg-press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "stiff",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "mesa-flexora",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "cadeira-extensora",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "rest": 90
+     },
+     {
+      "key": "panturrilha-em-pe",
+      "sets": 4,
+      "repsMin": 12,
+      "repsMax": 15,
+      "rest": 60
+     }
+    ]
+   }
+  ]
+ }
+]

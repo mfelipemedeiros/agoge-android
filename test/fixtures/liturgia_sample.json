@@ -1,0 +1,21 @@
+{
+  "data": "09/12/2026",
+  "liturgia": "Quarta-feira da 2ª Semana do Advento",
+  "cor": "Roxo",
+  "oracoes": {
+    "coleta": "Deus todo-poderoso, ajudai-nos a esperar vigilantes a vinda do vosso Filho.",
+    "oferendas": "Recebei, Senhor, as oferendas.",
+    "comunhao": "Saciados com este alimento, nós vos pedimos."
+  },
+  "leituras": {
+    "primeiraLeitura": [
+      {"referencia": "Is 40,25-31", "titulo": "Leitura do Livro do Profeta Isaías", "texto": "O Senhor, o Deus eterno, dá força ao cansado."}
+    ],
+    "salmo": [
+      {"referencia": "Sl 102", "titulo": "Salmo", "texto": "Bendize, ó minha alma, ao Senhor."}
+    ],
+    "evangelho": [
+      {"referencia": "Mt 11,28-30", "titulo": "Evangelho de Jesus Cristo segundo Mateus", "texto": "Vinde a mim, todos os que estais cansados."}
+    ]
+  }
+}

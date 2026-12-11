@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ADR-018: estado de proteção nunca vai para backup/transferência. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="agoge_protection.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="agoge_protection.xml" />
+    </device-transfer>
+</data-extraction-rules>

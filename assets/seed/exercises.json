@@ -1,0 +1,191 @@
+[
+ {
+  "key": "supino-reto",
+  "name": "Supino reto com barra",
+  "muscle": "peito",
+  "equipment": "barra",
+  "nameEn": "Bench Press"
+ },
+ {
+  "key": "supino-inclinado-halteres",
+  "name": "Supino inclinado com halteres",
+  "muscle": "peito",
+  "equipment": "halteres",
+  "nameEn": "Incline Dumbbell Press"
+ },
+ {
+  "key": "crucifixo-maquina",
+  "name": "Crucifixo na máquina",
+  "muscle": "peito",
+  "equipment": "maquina",
+  "nameEn": "Butterfly"
+ },
+ {
+  "key": "flexao",
+  "name": "Flexão de braços",
+  "muscle": "peito",
+  "equipment": "corpo",
+  "nameEn": "Pushups"
+ },
+ {
+  "key": "puxada-frente",
+  "name": "Puxada na frente",
+  "muscle": "costas",
+  "equipment": "polia",
+  "nameEn": "Wide-grip Pulldown"
+ },
+ {
+  "key": "remada-curvada",
+  "name": "Remada curvada com barra",
+  "muscle": "costas",
+  "equipment": "barra",
+  "nameEn": "Bent Over Barbell Row"
+ },
+ {
+  "key": "remada-baixa",
+  "name": "Remada baixa",
+  "muscle": "costas",
+  "equipment": "polia",
+  "nameEn": "Seated Cable Rows"
+ },
+ {
+  "key": "barra-fixa",
+  "name": "Barra fixa",
+  "muscle": "costas",
+  "equipment": "corpo",
+  "nameEn": "Pullups"
+ },
+ {
+  "key": "desenvolvimento-halteres",
+  "name": "Desenvolvimento com halteres",
+  "muscle": "ombros",
+  "equipment": "halteres",
+  "nameEn": "Dumbbell Shoulder Press"
+ },
+ {
+  "key": "elevacao-lateral",
+  "name": "Elevação lateral",
+  "muscle": "ombros",
+  "equipment": "halteres",
+  "nameEn": "Side Lateral Raise"
+ },
+ {
+  "key": "elevacao-frontal",
+  "name": "Elevação frontal",
+  "muscle": "ombros",
+  "equipment": "halteres",
+  "nameEn": "Front Dumbbell Raise"
+ },
+ {
+  "key": "rosca-direta",
+  "name": "Rosca direta com barra",
+  "muscle": "biceps",
+  "equipment": "barra",
+  "nameEn": "Barbell Curl"
+ },
+ {
+  "key": "rosca-alternada",
+  "name": "Rosca alternada com halteres",
+  "muscle": "biceps",
+  "equipment": "halteres",
+  "nameEn": "Alternate Hammer Curl"
+ },
+ {
+  "key": "triceps-corda",
+  "name": "Tríceps na polia com corda",
+  "muscle": "triceps",
+  "equipment": "polia",
+  "nameEn": "Triceps Pushdown"
+ },
+ {
+  "key": "triceps-testa",
+  "name": "Tríceps testa",
+  "muscle": "triceps",
+  "equipment": "barra",
+  "nameEn": "Skullcrusher SZ-bar"
+ },
+ {
+  "key": "mergulho-banco",
+  "name": "Mergulho no banco",
+  "muscle": "triceps",
+  "equipment": "corpo",
+  "nameEn": "Dips Between Two Benches"
+ },
+ {
+  "key": "agachamento-livre",
+  "name": "Agachamento livre",
+  "muscle": "quadriceps",
+  "equipment": "barra",
+  "nameEn": "Barbell Full Squat"
+ },
+ {
+  "key": "leg-press",
+  "name": "Leg press 45°",
+  "muscle": "quadriceps",
+  "equipment": "maquina",
+  "nameEn": "Leg Press"
+ },
+ {
+  "key": "cadeira-extensora",
+  "name": "Cadeira extensora",
+  "muscle": "quadriceps",
+  "equipment": "maquina",
+  "nameEn": "Leg Extensions"
+ },
+ {
+  "key": "agachamento-corpo",
+  "name": "Agachamento com peso corporal",
+  "muscle": "quadriceps",
+  "equipment": "corpo",
+  "nameEn": "Bodyweight Squat"
+ },
+ {
+  "key": "stiff",
+  "name": "Stiff com barra",
+  "muscle": "posterior",
+  "equipment": "barra",
+  "nameEn": "Stiff-legged Deadlifts"
+ },
+ {
+  "key": "mesa-flexora",
+  "name": "Mesa flexora",
+  "muscle": "posterior",
+  "equipment": "maquina",
+  "nameEn": "Leg Curls (laying)"
+ },
+ {
+  "key": "elevacao-pelvica",
+  "name": "Elevação pélvica",
+  "muscle": "gluteos",
+  "equipment": "barra",
+  "nameEn": "Barbell Hip Thrust"
+ },
+ {
+  "key": "afundo",
+  "name": "Afundo com halteres",
+  "muscle": "gluteos",
+  "equipment": "halteres",
+  "nameEn": "Dumbbell Lunges"
+ },
+ {
+  "key": "panturrilha-em-pe",
+  "name": "Panturrilha em pé",
+  "muscle": "panturrilha",
+  "equipment": "maquina",
+  "nameEn": "Standing Calf Raises"
+ },
+ {
+  "key": "abdominal-supra",
+  "name": "Abdominal supra",
+  "muscle": "abdomen",
+  "equipment": "corpo",
+  "nameEn": "Crunches"
+ },
+ {
+  "key": "prancha",
+  "name": "Prancha",
+  "muscle": "abdomen",
+  "equipment": "corpo",
+  "nameEn": "Plank"
+ }
+]

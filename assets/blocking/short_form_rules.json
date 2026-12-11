@@ -1,0 +1,17 @@
+{
+  "_comentario": "Ids de view dos players de vídeo curto. Mudam com atualizações dos apps: use o diagnóstico em Proteção para descobrir novos.",
+  "detectors": [
+    {
+      "pkg": "com.google.android.youtube",
+      "label": "YouTube Shorts",
+      "viewIds": ["reel_recycler", "reel_player_page_container"],
+      "texts": []
+    },
+    {
+      "pkg": "com.instagram.android",
+      "label": "Instagram Reels",
+      "viewIds": ["clips_viewer_view_pager"],
+      "texts": []
+    }
+  ]
+}

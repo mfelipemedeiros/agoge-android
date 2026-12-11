@@ -1,0 +1,174 @@
+{
+  "snapshots": {
+    "base": {
+      "version": 1,
+      "distractionBudget": 0,
+      "manualMode": "normal",
+      "schedule": [
+        {"weekday": null, "start": 540, "end": 720, "kind": "foco"},
+        {"weekday": null, "start": 1320, "end": 360, "kind": "dormir"},
+        {"weekday": 3, "start": 780, "end": 840, "kind": "treino"}
+      ],
+      "rules": [
+        {"pkg": "com.instagram.android", "label": "Instagram", "category": "distracao", "budget": 30},
+        {"pkg": "com.google.android.youtube", "label": "YouTube", "category": "distracao", "budget": null},
+        {"pkg": "com.android.chrome", "label": "Chrome", "category": "navegador", "budget": null},
+        {"pkg": "com.adult.app", "label": "App", "category": "adulto", "budget": null},
+        {"pkg": "com.example.essential", "label": "Essencial", "category": "essencial", "budget": null},
+        {"pkg": "com.android.settings", "label": "Ajustes", "category": "distracao", "budget": null},
+        {"pkg": "com.game.blocked", "label": "Jogo", "category": "bloqueado", "budget": null}
+      ],
+      "shortForm": [
+        {"pkg": "com.google.android.youtube", "mode": "block", "limit": 15},
+        {"pkg": "com.instagram.android", "mode": "limit", "limit": 10},
+        {"pkg": "com.zhiliaoapp.musically", "mode": "focus", "limit": 15},
+        {"pkg": "com.kwai.video", "mode": "off", "limit": 15}
+      ],
+      "detectors": [],
+      "unlocksPerDay": 3,
+      "vpn": {"enabled": true, "blockBrowsersWithoutVpn": true, "domains": []}
+    },
+    "limite": {
+      "version": 1,
+      "manualMode": "descanso",
+      "distractionBudget": 20,
+      "schedule": [],
+      "rules": [
+        {"pkg": "com.instagram.android", "label": "Instagram", "category": "distracao", "budget": null},
+        {"pkg": "com.google.android.youtube", "label": "YouTube", "category": "distracao", "budget": 15},
+        {"pkg": "com.whatsapp", "label": "WhatsApp", "category": "essencial", "budget": null}
+      ],
+      "shortForm": [],
+      "detectors": [],
+      "unlocksPerDay": 3,
+      "vpn": {"enabled": false, "blockBrowsersWithoutVpn": true, "domains": []}
+    },
+    "descanso": {
+      "version": 1,
+      "manualMode": "descanso",
+      "schedule": [],
+      "rules": [
+        {"pkg": "com.instagram.android", "label": "Instagram", "category": "distracao", "budget": null}
+      ],
+      "shortForm": [],
+      "detectors": [],
+      "unlocksPerDay": 3,
+      "vpn": {"enabled": false, "blockBrowsersWithoutVpn": true, "domains": []}
+    },
+    "focoManual": {
+      "version": 1,
+      "manualMode": "foco",
+      "schedule": [],
+      "rules": [
+        {"pkg": "com.instagram.android", "label": "Instagram", "category": "distracao", "budget": null}
+      ],
+      "shortForm": [
+        {"pkg": "com.instagram.android", "mode": "focus", "limit": 15}
+      ],
+      "detectors": [],
+      "unlocksPerDay": 3,
+      "vpn": {"enabled": false, "blockBrowsersWithoutVpn": true, "domains": []}
+    },
+    "rigido": {
+      "version": 1,
+      "manualMode": "normal",
+      "schedule": [
+        {"weekday": null, "days": [1, 2, 3, 4, 5], "start": 540, "end": 720, "kind": "foco", "title": "Trabalho", "lock": "tudo", "allow": ["com.slack", "com.android.chrome"]},
+        {"weekday": null, "days": [1, 2, 3, 4, 5], "start": 780, "end": 1080, "kind": "foco", "title": "Trabalho (tarde)", "lock": "tudo", "allow": ["com.slack"]},
+        {"weekday": null, "days": [6], "start": 600, "end": 660, "kind": "descanso", "title": "Sábado", "lock": "distracoes", "allow": []},
+        {"weekday": null, "days": [5], "start": 1320, "end": 120, "kind": "descanso", "title": "Noite de sexta", "lock": "tudo", "allow": []}
+      ],
+      "rules": [
+        {"pkg": "com.instagram.android", "label": "Instagram", "category": "distracao", "budget": null},
+        {"pkg": "com.android.chrome", "label": "Chrome", "category": "navegador", "budget": null},
+        {"pkg": "com.adult.app", "label": "App", "category": "adulto", "budget": null},
+        {"pkg": "com.example.essential", "label": "Essencial", "category": "essencial", "budget": null}
+      ],
+      "shortForm": [],
+      "detectors": [],
+      "unlocksPerDay": 3,
+      "lockAllow": [],
+      "vpn": {"enabled": true, "blockBrowsersWithoutVpn": true, "domains": []}
+    },
+    "sobreposto": {
+      "version": 1,
+      "manualMode": "normal",
+      "schedule": [
+        {"weekday": null, "start": 480, "end": 720, "kind": "foco", "title": "Trabalho focado"},
+        {"weekday": null, "days": [1, 2, 3, 4, 5], "start": 480, "end": 1080, "kind": "foco", "title": "Trabalho", "lock": "tudo", "allow": ["com.slack"]},
+        {"weekday": null, "start": 720, "end": 735, "kind": "oracao", "title": "Angelus"},
+        {"weekday": null, "start": 840, "end": 1020, "kind": "foco", "title": "Trabalho focado"}
+      ],
+      "rules": [],
+      "shortForm": [],
+      "detectors": [],
+      "unlocksPerDay": 3,
+      "vpn": {"enabled": false, "blockBrowsersWithoutVpn": true, "domains": []}
+    }
+  },
+  "cases": [
+    {"name": "sempre bloqueado: fora do foco", "snapshot": "base", "pkg": "com.game.blocked", "weekday": 1, "minute": 800, "expect": "BLOCK_ALWAYS"},
+    {"name": "sempre bloqueado: no foco", "snapshot": "base", "pkg": "com.game.blocked", "weekday": 1, "minute": 600, "expect": "BLOCK_ALWAYS"},
+    {"name": "sempre bloqueado: \"Preciso abrir\" não libera", "snapshot": "base", "pkg": "com.game.blocked", "weekday": 1, "minute": 800, "granted": ["com.game.blocked"], "expect": "BLOCK_ALWAYS"},
+    {"name": "essencial fixo vence regra", "snapshot": "base", "pkg": "com.android.settings", "weekday": 1, "minute": 600, "expect": "ALLOW"},
+    {"name": "câmera é essencial fixo", "snapshot": "base", "pkg": "com.android.camera2", "weekday": 1, "minute": 600, "expect": "ALLOW"},
+    {"name": "teclado é essencial fixo", "snapshot": "base", "pkg": "com.google.android.inputmethod.latin", "weekday": 1, "minute": 600, "expect": "ALLOW"},
+    {"name": "distração em bloco de foco", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 1, "minute": 600, "expect": "BLOCK_FOCUS"},
+    {"name": "distração fora de bloco pausa", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "expect": "PAUSE"},
+    {"name": "orçamento estourado", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "used": {"com.instagram.android": 30}, "expect": "BLOCK_BUDGET"},
+    {"name": "orçamento ainda não estourado", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "used": {"com.instagram.android": 29}, "expect": "PAUSE"},
+    {"name": "desbloqueio temporário", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "granted": ["com.instagram.android"], "expect": "ALLOW"},
+    {"name": "desbloqueio não vale em foco? vale (já liberado)", "snapshot": "base", "pkg": "com.google.android.youtube", "weekday": 1, "minute": 800, "granted": ["com.google.android.youtube"], "expect": "ALLOW"},
+    {"name": "noite (dormir) bloqueia", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 1, "minute": 1380, "expect": "BLOCK_FOCUS"},
+    {"name": "madrugada do dormir que cruza a meia-noite", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 2, "minute": 120, "expect": "BLOCK_FOCUS"},
+    {"name": "treino na quarta vira foco", "snapshot": "base", "pkg": "com.google.android.youtube", "weekday": 3, "minute": 800, "expect": "BLOCK_FOCUS"},
+    {"name": "treino só na quarta", "snapshot": "base", "pkg": "com.google.android.youtube", "weekday": 4, "minute": 800, "expect": "PAUSE"},
+    {"name": "descanso não libera distração: pausa com intenção", "snapshot": "descanso", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "expect": "PAUSE"},
+    {"name": "limite somado: abaixo do limite pausa", "snapshot": "limite", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "used": {"com.instagram.android": 10, "com.google.android.youtube": 9}, "expect": "PAUSE"},
+    {"name": "limite somado: atingido bloqueia todas as distrações", "snapshot": "limite", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "used": {"com.instagram.android": 10, "com.google.android.youtube": 10}, "expect": "BLOCK_BUDGET"},
+    {"name": "limite somado: uso de app essencial não conta", "snapshot": "limite", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "used": {"com.instagram.android": 5, "com.whatsapp": 120}, "expect": "PAUSE"},
+    {"name": "limite somado: orçamento do próprio app vence antes", "snapshot": "limite", "pkg": "com.google.android.youtube", "weekday": 1, "minute": 800, "used": {"com.google.android.youtube": 15}, "expect": "BLOCK_BUDGET"},
+    {"name": "limite somado: tempo combinado (concedido) abre", "snapshot": "limite", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "used": {"com.instagram.android": 3}, "granted": ["com.instagram.android"], "expect": "ALLOW"},
+    {"name": "limite somado: essencial nunca bloqueia", "snapshot": "limite", "pkg": "com.whatsapp", "weekday": 1, "minute": 800, "used": {"com.instagram.android": 50}, "expect": "ALLOW"},
+    {"name": "modo manual foco bloqueia", "snapshot": "focoManual", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "expect": "BLOCK_FOCUS"},
+    {"name": "adulto sempre bloqueado", "snapshot": "base", "pkg": "com.adult.app", "weekday": 1, "minute": 800, "expect": "BLOCK_ADULT"},
+    {"name": "adulto ignora desbloqueio", "snapshot": "base", "pkg": "com.adult.app", "weekday": 1, "minute": 800, "granted": ["com.adult.app"], "expect": "BLOCK_ADULT"},
+    {"name": "navegador sem VPN", "snapshot": "base", "pkg": "com.android.chrome", "weekday": 1, "minute": 800, "vpnActive": false, "expect": "BLOCK_NO_VPN"},
+    {"name": "navegador com VPN", "snapshot": "base", "pkg": "com.android.chrome", "weekday": 1, "minute": 800, "vpnActive": true, "expect": "ALLOW"},
+    {"name": "navegador sem VPN mas VPN desativada na config", "snapshot": "descanso", "pkg": "com.android.chrome", "weekday": 1, "minute": 800, "vpnActive": false, "expect": "ALLOW"},
+    {"name": "essencial da config", "snapshot": "base", "pkg": "com.example.essential", "weekday": 1, "minute": 600, "expect": "ALLOW"},
+    {"name": "app sem regra", "snapshot": "base", "pkg": "com.example.notes", "weekday": 1, "minute": 600, "expect": "ALLOW"},
+    {"name": "app novo suspeito (heurística)", "snapshot": "base", "pkg": "com.fun.xxx.player", "weekday": 1, "minute": 800, "expect": "BLOCK_ADULT"},
+    {"name": "vídeo curto: bloquear sempre", "snapshot": "base", "pkg": "com.google.android.youtube", "weekday": 1, "minute": 800, "shortUsed": 0, "expectShort": true},
+    {"name": "vídeo curto: limite não atingido", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "shortUsed": 9, "expectShort": false},
+    {"name": "vídeo curto: limite atingido", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "shortUsed": 10, "expectShort": true},
+    {"name": "vídeo curto: limite em foco bloqueia", "snapshot": "base", "pkg": "com.instagram.android", "weekday": 1, "minute": 600, "shortUsed": 0, "expectShort": true},
+    {"name": "vídeo curto: só em foco, fora do foco", "snapshot": "base", "pkg": "com.zhiliaoapp.musically", "weekday": 1, "minute": 800, "shortUsed": 0, "expectShort": false},
+    {"name": "vídeo curto: só em foco, no foco", "snapshot": "base", "pkg": "com.zhiliaoapp.musically", "weekday": 1, "minute": 600, "shortUsed": 0, "expectShort": true},
+    {"name": "vídeo curto: desligado", "snapshot": "base", "pkg": "com.kwai.video", "weekday": 1, "minute": 600, "shortUsed": 99, "expectShort": false},
+    {"name": "vídeo curto: sem configuração", "snapshot": "base", "pkg": "com.example.notes", "weekday": 1, "minute": 600, "shortUsed": 99, "expectShort": false},
+    {"name": "vídeo curto: foco manual", "snapshot": "focoManual", "pkg": "com.instagram.android", "weekday": 1, "minute": 800, "shortUsed": 0, "expectShort": true},
+    {"name": "bloqueio total: app fora da lista bloqueia", "snapshot": "rigido", "pkg": "com.whatsapp", "weekday": 1, "minute": 600, "expect": "BLOCK_SCHEDULE"},
+    {"name": "bloqueio total: app liberado abre", "snapshot": "rigido", "pkg": "com.slack", "weekday": 1, "minute": 600, "expect": "ALLOW"},
+    {"name": "bloqueio total: navegador liberado sem VPN pede filtro", "snapshot": "rigido", "pkg": "com.android.chrome", "weekday": 1, "minute": 600, "vpnActive": false, "expect": "BLOCK_NO_VPN"},
+    {"name": "bloqueio total: navegador liberado com VPN abre", "snapshot": "rigido", "pkg": "com.android.chrome", "weekday": 1, "minute": 600, "expect": "ALLOW"},
+    {"name": "bloqueio total: navegador fora da lista da tarde bloqueia", "snapshot": "rigido", "pkg": "com.android.chrome", "weekday": 1, "minute": 900, "expect": "BLOCK_SCHEDULE"},
+    {"name": "bloqueio total: categoria essencial abre", "snapshot": "rigido", "pkg": "com.example.essential", "weekday": 1, "minute": 600, "expect": "ALLOW"},
+    {"name": "bloqueio total: teclado Samsung é essencial fixo", "snapshot": "rigido", "pkg": "com.samsung.android.honeyboard", "weekday": 1, "minute": 600, "expect": "ALLOW"},
+    {"name": "bloqueio total: adulto continua sem desbloqueio", "snapshot": "rigido", "pkg": "com.adult.app", "weekday": 1, "minute": 600, "granted": ["com.adult.app"], "expect": "BLOCK_ADULT"},
+    {"name": "bloqueio total: 'Preciso abrir' libera temporariamente", "snapshot": "rigido", "pkg": "com.whatsapp", "weekday": 1, "minute": 600, "granted": ["com.whatsapp"], "expect": "ALLOW"},
+    {"name": "almoço (intervalo) libera app comum", "snapshot": "rigido", "pkg": "com.whatsapp", "weekday": 1, "minute": 750, "expect": "ALLOW"},
+    {"name": "almoço: distração só pede pausa", "snapshot": "rigido", "pkg": "com.instagram.android", "weekday": 1, "minute": 750, "expect": "PAUSE"},
+    {"name": "domingo de manhã: bloqueio de dias úteis não vale", "snapshot": "rigido", "pkg": "com.whatsapp", "weekday": 7, "minute": 600, "expect": "ALLOW"},
+    {"name": "só distrações: bloqueia distração mesmo em descanso", "snapshot": "rigido", "pkg": "com.instagram.android", "weekday": 6, "minute": 630, "expect": "BLOCK_FOCUS"},
+    {"name": "só distrações: app comum abre", "snapshot": "rigido", "pkg": "com.whatsapp", "weekday": 6, "minute": 630, "expect": "ALLOW"},
+    {"name": "noite de sexta atravessa a meia-noite (sábado 01h)", "snapshot": "rigido", "pkg": "com.whatsapp", "weekday": 6, "minute": 60, "expect": "BLOCK_SCHEDULE"},
+    {"name": "noite de sábado não tem o bloco de sexta (domingo 01h)", "snapshot": "rigido", "pkg": "com.whatsapp", "weekday": 7, "minute": 60, "expect": "ALLOW"},
+    {"name": "sobreposto: mesmo início, vale o mais rígido (09h)", "snapshot": "sobreposto", "pkg": "com.whatsapp", "weekday": 1, "minute": 540, "expect": "BLOCK_SCHEDULE"},
+    {"name": "sobreposto: Angelus por dentro não solta o bloqueio (12h05)", "snapshot": "sobreposto", "pkg": "com.whatsapp", "weekday": 1, "minute": 725, "expect": "BLOCK_SCHEDULE"},
+    {"name": "sobreposto: fora dos outros blocos (12h30)", "snapshot": "sobreposto", "pkg": "com.whatsapp", "weekday": 1, "minute": 750, "expect": "BLOCK_SCHEDULE"},
+    {"name": "sobreposto: bloco sem bloqueio começou depois (15h)", "snapshot": "sobreposto", "pkg": "com.whatsapp", "weekday": 1, "minute": 900, "expect": "BLOCK_SCHEDULE"},
+    {"name": "sobreposto: depois do expediente (18h30)", "snapshot": "sobreposto", "pkg": "com.whatsapp", "weekday": 1, "minute": 1110, "expect": "ALLOW"},
+    {"name": "sobreposto: liberado do bloco rígido abre (15h)", "snapshot": "sobreposto", "pkg": "com.slack", "weekday": 1, "minute": 900, "expect": "ALLOW"}
+  ]
+}
